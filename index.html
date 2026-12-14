@@ -52,7 +52,7 @@
           <li>Open your invitation in <strong>TestFlight</strong>. Install <strong>Stillby</strong> and open it. Beta access is checked automatically. You don’t need a Stillby password or an OpenAI key.</li>
           <li>On <strong>Shoots</strong>, tap <strong>Shoot without a plan</strong>. On the shooting screen, tap the camera name and choose <strong>This iPhone</strong>. If it’s already selected, you’re ready.</li>
           <li>Tap <strong>Add from Photos</strong> and pick a non-private photo. A cup on a windowsill works well. To take a new photo instead, <a href="#iphone">start a camera session</a>.</li>
-          <li>Check the photo on screen and tap <strong>Get a tip</strong>. The selected preview and shooting context go to OpenAI. Read the suggested change, then <a href="#coaching">try a retake</a>.</li>
+          <li>Check the photo on screen and tap <strong>Get a tip</strong>. Stillby <a href="#photo-safety">checks the preview on your iPhone</a> before sending it with the shooting context to OpenAI. Read the suggested change, then <a href="#coaching">try a retake</a>.</li>
         </ol>
         <aside><strong>Prefer to start without a photo?</strong> Use the planner below. You can describe a scene without attaching a picture or sharing your location.</aside>
       </section>
@@ -157,11 +157,19 @@
         <p>For example, after spending $0.30 and reinstalling, a new installation may show $0.00 of estimated usage while your monthly balance still shows $4.70 of $5.00 remaining.</p>
         <h3>What leaves your phone?</h3>
         <p>Stillby checks beta access automatically. The access service receives an app-specific account identifier and proof of installation. Coaching requests go directly to OpenAI and can include your question, earlier conversation, place, shoot details, filenames, camera settings, selected image previews and detail crops. Automatic shoot summaries can also use photos.</p>
-        <p>Use photos you’re comfortable sharing. Stillby checks images on the device before uploading. If an upload is paused, choose another image or ask without a photo. To review sharing details, tap <strong>Beta access</strong> in Model &amp; usage.</p>
+        <p>To review sharing details, tap <strong>Beta access</strong> in Model &amp; usage.</p>
+        <h3 id="photo-safety">How does the NSFW check work?</h3>
+        <p>Stillby checks for sensitive content such as nudity, sexual imagery and graphic violence. This “not safe for work” (NSFW) check runs entirely on your iPhone. It only looks at images prepared for coaching or shoot summaries. It doesn’t scan your photo library.</p>
+        <p>Stillby checks each preview and detail crop separately before sending it to OpenAI. A preview can pass even if a later close-up triggers a pause. If the check flags an image or can’t run, Stillby blocks that upload. You can still take and review photos.</p>
+        <p>The check can flag harmless photos or miss sensitive content. Only use photos you’re comfortable sharing with OpenAI. <a href="#upload-paused">See what to do if an upload pauses.</a></p>
       </section>
       <section id="help">
         <p class="eyebrow">08 / Troubleshooting</p>
         <h2>When something goes wrong</h2>
+        <details id="upload-paused">
+          <summary>Photo upload paused</summary>
+          <p>If the <a href="#photo-safety">on-device check</a> flagged a photo, tap the paperclip in the chat and choose another photo. If the check couldn’t run, try sending again. In either case, you can tap the paperclip, choose <strong>Ask without a photo</strong> and send your question.</p>
+        </details>
         <details id="access-paused"><summary>Access checks are temporarily paused</summary><p>Open <strong>Shoots → … → Model &amp; usage</strong> and look for the retry time. If the planner is still working, give it time to resume. If it has stopped, wait until the time shown and tap <strong>Get new ideas</strong> once. Reinstalling won’t reset the beta allowance.</p></details>
         <details id="forecast"><summary>The forecast or photo idea is unavailable</summary><p>Ideas can work without a forecast. Check your internet connection, especially while connected to Sony Wi-Fi. If your location expired, use the location arrow again or choose a place by name. When the request has stopped, use <strong>Get new ideas</strong>. If you already have an idea, you can still keep it.</p></details>
         <details id="missing-photos"><summary>My iPhone photos haven’t appeared</summary><p>Return to Stillby after taking the photos. For automatic pickup, make sure you started a session and allowed Full Access to Photos in iPhone Settings. Otherwise, tap <strong>Add from Photos</strong> and select the missing frames.</p></details>
