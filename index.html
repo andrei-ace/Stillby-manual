@@ -1,0 +1,184 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#141513">
+  <title>Stillby field guide · iPhone and Sony</title>
+  <meta name="description" content="Get started with Stillby for iPhone. Plan a photo, connect a Sony camera, ask for a tip, compare retakes and review a saved shoot.">
+  <link rel="icon" href="mark.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="guide.css">
+  <script src="guide.js" defer></script>
+</head>
+<body id="top">
+<a class="skip" href="#start">Skip to instructions</a>
+<header class="bar">
+  <div class="wrap bar-inner">
+    <a class="brand" href="#top"><img src="mark.svg" alt="" width="34" height="34">Stillby</a>
+    <span class="edition">iPhone user manual</span>
+    <a class="support" href="#help">Troubleshooting <span aria-hidden="true">↘</span></a>
+    <button id="menu" aria-expanded="false" aria-controls="contents" hidden>Contents <span aria-hidden="true"></span></button>
+  </div>
+</header>
+<main class="wrap">
+  <div class="hero">
+    <img class="cover" src="images/bookshop.jpg" alt="" width="1320" height="880" fetchpriority="high">
+    <div class="hero-text">
+      <p class="eyebrow">TestFlight <span>·</span> Build 178</p>
+      <h1>Stillby <em>field guide</em></h1>
+      <p>Find a shot, try one change and see what improved. Start with your iPhone or connect a Sony camera.</p>
+      <div class="links"><a class="primary" href="#start">Quick start <span aria-hidden="true">↓</span></a><a href="#sony">Sony setup <span aria-hidden="true">↗</span></a></div>
+    </div>
+  </div>
+  <div class="layout">
+    <nav id="contents" aria-label="Guide contents">
+      <p class="eyebrow">In this guide</p>
+      <a href="#start"><span>01</span>Quick start</a>
+      <a href="#plan"><span>02</span>Find a photo idea</a>
+      <a href="#iphone"><span>03</span>Shoot with iPhone</a>
+      <a href="#sony"><span>04</span>Connect a Sony</a>
+      <a href="#coaching"><span>05</span>Tips and retakes</a>
+      <a href="#review"><span>06</span>Finish and review</a>
+      <a href="#access"><span>07</span>Beta access and privacy</a>
+      <a href="#help"><span>08</span>Troubleshooting</a>
+      <a href="#feedback"><span>09</span>Send feedback</a>
+    </nav>
+    <div class="chapters">
+      <section id="start">
+        <p class="eyebrow">01 / Start here</p>
+        <h2>Get your first tip</h2>
+        <p class="lead">All you need is an iPhone running iOS 26 or later, an invitation to the Stillby beta and an internet connection.</p>
+        <ol class="steps">
+          <li>Open your invitation in <strong>TestFlight</strong>. Install <strong>Stillby</strong> and open it. Beta access is checked automatically. You don’t need a Stillby password or an OpenAI key.</li>
+          <li>On <strong>Shoots</strong>, tap <strong>Shoot without a plan</strong>. On the shooting screen, tap the camera name and choose <strong>This iPhone</strong>. If it’s already selected, you’re ready.</li>
+          <li>Tap <strong>Add from Photos</strong> and pick a non-private photo. A cup on a windowsill works well. To take a new photo instead, <a href="#iphone">start a camera session</a>.</li>
+          <li>Check the photo on screen and tap <strong>Get a tip</strong>. The selected preview and shooting context go to OpenAI. Read the suggested change, then <a href="#coaching">try a retake</a>.</li>
+        </ol>
+        <aside><strong>Prefer to start without a photo?</strong> Use the planner below. You can describe a scene without attaching a picture or sharing your location.</aside>
+      </section>
+      <section id="plan">
+        <p class="eyebrow">02 / Planning</p>
+        <h2>Find a photo idea</h2>
+        <div class="split">
+          <div>
+            <p>Open <strong>Shoots → Find a photo idea</strong>. You can plan with your camera switched off.</p>
+            <ol>
+              <li>Search for a place, tap the location arrow or leave the place blank. Choose <strong>Now</strong> or <strong>Later</strong>. For a future shoot, check the local time at the chosen place.</li>
+              <li>Tap <strong>Camera</strong> to pick your iPhone or Sony. For Sony, check which lenses you’ll have with you.</li>
+              <li>Under <strong>Anything in mind?</strong>, describe your subject and any limits. Try “I have five minutes for a portrait by a window. No flash.”</li>
+              <li>Tap <strong>Get a suggestion</strong>. If Stillby asks a follow-up, give it the missing detail.</li>
+            </ol>
+          </div>
+          <a class="screen" href="images/photo-ideas.png" aria-label="Open the full example of choosing a portrait idea"><img src="images/photo-ideas.png" alt="Two portrait ideas with a window-side portrait selected and instructions for the first shot." width="1170" height="2532" loading="lazy"></a>
+        </div>
+        <p>Tap an idea to see the first shot. <strong>Get new ideas</strong> asks for alternatives. <strong>Keep this idea</strong> saves your choice on Shoots. When you’re ready, tap <strong>Start this shoot</strong>.</p>
+        <p class="note">If access is renewing, leave <strong>Finding photo ideas</strong> open. Stillby can wait once for up to 30 seconds before retrying access. An expired forecast can be left out of the suggestion. Going back cancels the pending idea.</p>
+      </section>
+      <section id="iphone">
+        <p class="eyebrow">03 / Apple Camera</p>
+        <h2>Shoot with iPhone</h2>
+        <div class="split">
+          <div>
+            <h3>Pick photos yourself</h3>
+            <p>With <strong>This iPhone</strong> selected, tap <strong>Add from Photos</strong>. Pick the images you want to include. This is the simplest way to try Stillby without giving it full library access.</p>
+            <h3>Collect new shots automatically</h3>
+            <ol>
+              <li>Tap <strong>Start session</strong>. Automatic pickup needs <strong>Full Access</strong> to Photos.</li>
+              <li>Open Apple’s <strong>Camera</strong> app and take a few pictures. Return to Stillby to check the previews.</li>
+              <li>Tap <strong>Finish session</strong> when you’re done collecting photos. The shoot stays open for tips, retakes and review.</li>
+            </ol>
+          </div>
+          <a class="screen" href="images/iphone-session.png" aria-label="Open the full iPhone session example"><img src="images/iphone-session.png" alt="The Shooting screen showing an iPhone session, the current photo and the Get a tip button." width="390" height="844" loading="lazy"></a>
+        </div>
+        <p>To undo an import, open the photo and choose <strong>… → Remove from shoot → Remove photo</strong>. The original stays in Apple Photos.</p>
+      </section>
+      <section id="sony">
+        <p class="eyebrow">04 / Sony Wi-Fi</p>
+        <h2>Connect a Sony</h2>
+        <p class="lead">These menu names are for the Sony α7 V. Keep the camera awake and your iPhone nearby during setup.</p>
+        <p>Enable <strong>Remote Shooting</strong> on the camera. Set <strong>Still Img. Save Dest.</strong> to <strong>Dest.+Camera</strong> so the originals stay on the card. For RAW+JPEG, start with <strong>JPEG Only</strong> transfer at <strong>2M</strong> if offered.</p>
+        <p>In Stillby, open a shoot, tap the camera name and choose <strong>Sony</strong>. Use the gear beside Sony to open Wi-Fi setup. Pick the connection that matches where you are.</p>
+        <div class="paths">
+          <div><h3>Out in the field</h3><p>Choose <strong>Wi-Fi Direct</strong>. On the Sony, display <strong>Wi-Fi Direct Info.</strong> Tap <strong>Scan Wi-Fi QR</strong> in Stillby and scan the code. Choose <strong>Join from Stillby</strong> or <strong>Join in iPhone Settings</strong>.</p><p class="note">The camera’s network may have no internet. Coaching may use mobile data.</p></div>
+          <div><h3>On shared Wi-Fi</h3><p>Connect both devices to the same Wi-Fi network. Choose <strong>Same Wi-Fi network</strong>. On the Sony, open <strong>Network → Wi-Fi → Display Wi-Fi Info.</strong> and enter the camera’s IP address in Stillby.</p><p class="note">Some guest networks prevent devices from connecting to each other.</p></div>
+        </div>
+        <h3>Authorize and take a test shot</h3>
+        <ol>
+          <li>If asked, open <strong>Network → Network Option → Access Authen. Info</strong> on the Sony. These details are separate from the Wi-Fi QR code.</li>
+          <li>Tap <strong>Scan access details</strong> and frame the Sony display. Confirm with <strong>Use scanned details</strong> or fill any missing fields by hand. Keep the codes and passwords private.</li>
+          <li>Tap <strong>Connect camera</strong>, allow <strong>Local Network</strong> access and wait for <strong>Ready</strong>. Press the Sony shutter. Check that the preview arrives in Stillby and the original is on the card.</li>
+        </ol>
+        <details><summary>Choose lenses for the shoot</summary><p>Go to <strong>Shoots → … → My equipment</strong>. Bookmark a lens in <strong>All lenses</strong>, then find it in <strong>My lenses</strong> and tap <strong>Pack</strong>. Review <strong>Packed</strong> and tap <strong>Save</strong>. During a shoot, use <strong>Carried kit</strong> to update the bag.</p></details>
+        <details><summary>Bring in an earlier frame</summary><p>Tap <strong>Browse card</strong>, open the frame and choose <strong>Add to shoot</strong>. Browsing alone doesn’t add photos.</p></details>
+        <details><summary>Use hands-free capture with the phone locked</summary><p>When the Sony is <strong>Ready</strong>, tap <strong>Start hands-free capture</strong>. This records audio on the iPhone, including while you’re back on Shoots. Only use it where recording is appropriate. Tap <strong>Stop hands-free capture</strong> or finish the shoot to stop. Find the recording in <strong>Files → On My iPhone → Stillby → Hands-free recordings</strong>.</p></details>
+      </section>
+      <section id="coaching">
+        <p class="eyebrow">05 / Coaching</p>
+        <h2>Try one change at a time</h2>
+        <p>On <strong>Shooting</strong>, select a photo and tap <strong>Get a tip</strong>. If you already have a conversation about the frame, tap <strong>Continue chat</strong>. Ask a specific question such as “What’s pulling attention away from the face?”</p>
+        <figure>
+          <div class="pair">
+            <div><img loading="lazy" src="images/first-frame.jpg" width="1320" height="880" alt="A bright shop sign beside the face of a passerby in an orange coat."><span>First shot</span></div>
+            <div><img loading="lazy" src="images/second-frame.jpg" width="1320" height="880" alt="The same passerby against a darker doorway, farther from the bright sign."><span>Retake</span></div>
+          </div>
+          <figcaption>Look at the gap between the face and the bright sign. A small change in viewpoint puts the face against the dark doorway.</figcaption>
+        </figure>
+        <ol>
+          <li>Read the tip and look for the suggested sign of improvement. Tap <strong>Why?</strong> to understand the advice.</li>
+          <li>Tap <strong>Retake</strong> beside the original photo. On iPhone, take the new shots in Camera and return to Stillby. On Sony, use the physical shutter, wait for the previews and tap <strong>Finish retake</strong>.</li>
+          <li>Check the comparison in the same chat. Stillby compares the original with up to three retakes. If you took more, it starts with the latest three. Use <strong>Change selection</strong> to choose others. All the captures stay in the shoot.</li>
+        </ol>
+        <p class="note">For a different question, use the paperclip to change the attachment or choose <strong>Ask without a photo</strong>. To change the aim of the whole shoot, use <strong>Change goal</strong> in Shoot details.</p>
+      </section>
+      <section id="review">
+        <p class="eyebrow">06 / Review</p>
+        <h2>Finish and review a shoot</h2>
+        <div class="split">
+          <div>
+            <p>From Shooting, open <strong>Shoot details → Finish shoot</strong>. Review the photos and choose <strong>Save and finish</strong>.</p>
+            <p>With completed coaching conversations, Stillby can prepare a lesson from your replies and photos. Look for what you tried, what changed and what to try next. Tap a thumbnail to inspect it.</p>
+            <p>A shoot with photos but no completed chats is saved locally. Reopen it from <strong>Shoots → Past shoots</strong>. You can review saved photos offline.</p>
+            <aside><strong>Missing a photo?</strong> If Stillby says pickup is incomplete, use <strong>Try again</strong> before finishing. Choosing <strong>Finish without remaining photos</strong> leaves those frames out of the shoot.</aside>
+          </div>
+          <a class="screen" href="images/saved-shoot.png" aria-label="Open the full saved lesson example"><img src="images/saved-shoot.png" alt="A saved shoot showing two boat photographs and a lesson about moving closer." width="1170" height="2532" loading="lazy"></a>
+        </div>
+      </section>
+      <section id="access">
+        <p class="eyebrow">07 / TestFlight</p>
+        <h2>Beta access and privacy</h2>
+        <p>Go to <strong>Shoots → … → Model &amp; usage</strong>. Choose <strong>Normal</strong> for faster replies or <strong>High</strong> for more detail.</p>
+        <h3>Why do the two amounts differ?</h3>
+        <dl>
+          <dt>Usage · This installation</dt>
+          <dd>Estimated coaching costs on this installation, including planning. Deleting and reinstalling the app resets this estimate.</dd>
+          <dt>Beta access</dt>
+          <dd>Your remaining monthly allowance. The default is US$5. Spending from earlier installations this month still counts. The allowance resets on the first of the month at 00:00 UTC.</dd>
+        </dl>
+        <p>For example, after spending $0.30 and reinstalling, a new installation may show $0.00 of estimated usage while your monthly balance still shows $4.70 of $5.00 remaining.</p>
+        <h3>What leaves your phone?</h3>
+        <p>Stillby checks beta access automatically. The access service receives an app-specific account identifier and proof of installation. Coaching requests go directly to OpenAI and can include your question, earlier conversation, place, shoot details, filenames, camera settings, selected image previews and detail crops. Automatic shoot summaries can also use photos.</p>
+        <p>Use photos you’re comfortable sharing. Stillby checks images on the device before uploading. If an upload is paused, choose another image or ask without a photo. To review sharing details, tap <strong>Beta access</strong> in Model &amp; usage.</p>
+      </section>
+      <section id="help">
+        <p class="eyebrow">08 / Troubleshooting</p>
+        <h2>When something goes wrong</h2>
+        <details id="access-paused"><summary>Access checks are temporarily paused</summary><p>Open <strong>Shoots → … → Model &amp; usage</strong> and look for the retry time. If the planner is still working, give it time to resume. If it has stopped, wait until the time shown and tap <strong>Get new ideas</strong> once. Reinstalling won’t reset the beta allowance.</p></details>
+        <details id="forecast"><summary>The forecast or photo idea is unavailable</summary><p>Ideas can work without a forecast. Check your internet connection, especially while connected to Sony Wi-Fi. If your location expired, use the location arrow again or choose a place by name. When the request has stopped, use <strong>Get new ideas</strong>. If you already have an idea, you can still keep it.</p></details>
+        <details id="missing-photos"><summary>My iPhone photos haven’t appeared</summary><p>Return to Stillby after taking the photos. For automatic pickup, make sure you started a session and allowed Full Access to Photos in iPhone Settings. Otherwise, tap <strong>Add from Photos</strong> and select the missing frames.</p></details>
+        <details id="connection"><summary>Sony is disconnected or no preview arrives</summary><p>Wake the camera and recheck Remote Shooting. Confirm that the iPhone is on the intended Wi-Fi network and that Stillby has Local Network permission. Tap <strong>Reconnect</strong>. If you changed networks, use <strong>Edit Wi-Fi setup</strong> to check the IP address or camera access details. Check <strong>Browse card</strong> for frames you took while disconnected.</p></details>
+        <details id="reply"><summary>A coaching reply was interrupted</summary><p>Check that the intended photo is still attached, then use <strong>Try again</strong> in the chat. The original request may already count toward your usage. Avoid sending the same question repeatedly.</p></details>
+        <details id="allowance"><summary>The monthly allowance has run out</summary><p>You can keep shooting and review saved photos. Check <strong>Beta access</strong> for the reset date. New coaching needs available credit.</p></details>
+      </section>
+      <section id="feedback">
+        <p class="eyebrow">09 / Feedback</p>
+        <h2>Report a problem</h2>
+        <p>Open <a href="https://testflight.apple.com/">TestFlight</a> on your iPhone, select <strong>Stillby</strong> and tap <strong>Send Beta Feedback</strong>. Include the build number, iPhone and iOS version, time and time zone, what you tapped, and what happened. For Sony, add the camera model, firmware and connection type.</p>
+        <p>Crop out private photos, locations, tester IDs, QR codes and passwords before attaching a screenshot. Share your Tester ID privately only if support requests it.</p>
+        <a class="back" href="#top">Back to the top ↑</a>
+      </section>
+    </div>
+  </div>
+</main>
+<footer><div class="wrap"><span>Stillby · TestFlight 178</span><span>Example screens use simulated shoots.</span></div></footer>
+</body>
+</html>
